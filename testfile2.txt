@@ -1,0 +1,4 @@
+Hello from fd
+Hello from fd_dup1(dup)
+Hello from fd_dup2(dup2)
+Hello from fd_dup3(fcntl)
